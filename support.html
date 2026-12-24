@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BP Manager Support</title>
+<style>
+  :root { color-scheme: light dark; --text:#1e1e1e; --muted:#5f5f5f; --bg:#fff; --line:#dcdcdc; --accent:#1f63b3; }
+  @media (prefers-color-scheme: dark) { :root { --text:#ececec; --muted:#a8a8a8; --bg:#171717; --line:#3a3a3a; --accent:#7db4f2; } }
+  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 -apple-system, system-ui, sans-serif; }
+  main { max-width:660px; margin:0 auto; padding:40px 20px 64px; }
+  h1 { font-size:30px; line-height:1.2; margin:0 0 8px; }
+  h2 { font-size:21px; margin:32px 0 6px; }
+  h3 { font-size:17px; margin:20px 0 4px; }
+  p, ul, ol { margin:0 0 12px; } li { margin-bottom:6px; } ul, ol { padding-left:24px; }
+  a { color:var(--accent); } .muted { color:var(--muted); }
+  footer { margin-top:40px; padding-top:16px; border-top:1px solid var(--line); font-size:15px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+<h1>BP Manager support</h1>
+<p class="muted">Help with the BP Manager app for iPhone and iPad.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:basalts_manager_0n@icloud.com">basalts_manager_0n@icloud.com</a>. Please include your monitor's model number and what
+the app's Import screen said. Please don't send your readings unless they're needed to explain the problem.</p>
+
+<h2>Connect your monitor</h2>
+<ol>
+  <li>In the app, open <b>Settings</b>, choose your monitor's model and tap <b>Save</b>.</li>
+  <li>Open <b>Import</b>, press the monitor's Bluetooth button and tap <b>Discover Device</b>.</li>
+  <li>The first time only, hold the monitor's Bluetooth button until <b>-P-</b> blinks, tap <b>Pair with monitor</b>
+    and accept the pairing request.</li>
+  <li>Press the monitor's Bluetooth button once, then tap <b>Import</b>.</li>
+</ol>
+
+<h2>Which monitors work?</h2>
+<p>The app has been tested with the Omron Evolv (HEM-7600T). It also includes support for these Omron models, which
+haven't been tested with the app: HEM-6232T, HEM-7143T2, HEM-7150T, HEM-7155T, HEM-7156T, HEM-7322T, HEM-7342T,
+HEM-7361T, HEM-7377T1, HEM-7380T1 and HEM-7530T.</p>
+
+<h2>Common problems</h2>
+<h3>The monitor isn't found</h3>
+<p>Check that Bluetooth is on and that BP Manager is allowed to use it in iOS Settings, under Privacy &amp; Security ›
+Bluetooth. Keep the monitor close, press its Bluetooth button and try again.</p>
+<h3>The app says there's an old pairing</h3>
+<p>In iOS Settings › Bluetooth, tap the info button next to the monitor and choose <b>Forget This Device</b>. The Evolv
+appears there as BP7000. Then pair again.</p>
+<h3>Some readings are missing</h3>
+<p>The app skips readings dated before 2025, because they usually mean the monitor's clock wasn't set.</p>
+<h3>Readings don't appear in Apple Health</h3>
+<p>Turn on <b>Save my readings to Apple Health</b> in the app's Settings. If it's already on, open the Health app, tap your
+picture, then Apps › BP Manager, and allow Blood Pressure and Heart Rate.</p>
+
+<h2>Back up or delete your readings</h2>
+<p>Your readings are in the Files app, under On My iPhone (or iPad) › BP Manager, in <b>data.json</b>. Copy that file to keep a backup.
+Deleting the app deletes its data from your device. Readings saved to Apple Health stay there until you delete them
+in the Health app.</p>
+
+<h2>Health notice</h2>
+<p>BP Manager is for keeping track of your readings only. It doesn't diagnose or treat any condition. Check with your
+doctor before making medical decisions. In an emergency, call your local emergency number.</p>
+<footer><a href="privacy.html">Privacy policy</a><br>BP Manager is an independent app. It is not made, endorsed or supported by Omron. Omron is a trademark of its owner.</footer>
+</main>
+</body>
+</html>
